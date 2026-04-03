@@ -3,7 +3,7 @@ import Hero from './components/Hero';
 import Services from './components/Services';
 import Community from './components/Community';
 import Contact from './components/Contact';
-
+import SharedFooter from './components/SharedFooter'
 function App() {
   return (
     <div>
