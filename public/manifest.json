@@ -1,0 +1,57 @@
+{
+    "name": "Tunje Amakhosi Security",
+    "short_name": "Tunje Amakhosi",
+    "description": "Reliable 24/7 security and rapid response services in Bindura, Zimbabwe. Led by Director Lucky Kapiya.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0b2545",
+    "theme_color": "#0b2545",
+    "orientation": "portrait-primary",
+    "scope": "/",
+    "lang": "en",
+    "categories": [
+        "security",
+        "business",
+        "utilities"
+    ],
+    "icons": [
+        {
+            "src": "/tunjeamakhosilogo.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/tunjeamakhosilogo.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "Call Reaction Team",
+            "short_name": "Call Now",
+            "description": "Call the Tunje Amakhosi reaction team directly",
+            "url": "tel:+263783361601",
+            "icons": [
+                {
+                    "src": "/tunjeamakhosilogo.png",
+                    "sizes": "96x96"
+                }
+            ]
+        },
+        {
+            "name": "WhatsApp Director",
+            "short_name": "WhatsApp",
+            "description": "Chat with Director Lucky Kapiya on WhatsApp",
+            "url": "https://wa.me/263775656320",
+            "icons": [
+                {
+                    "src": "/tunjeamakhosilogo.png",
+                    "sizes": "96x96"
+                }
+            ]
+        }
+    ]
+}
